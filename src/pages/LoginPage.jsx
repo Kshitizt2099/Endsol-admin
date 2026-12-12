@@ -43,7 +43,7 @@ export function LoginPage({ onLogin }) {
   return (
     <div className="login-shell">
       <form className="login-card" onSubmit={handleSubmit}>
-        <h1>ennedsol.on</h1>
+        <h1>eneedsol.on</h1>
         <p className="login-subtitle">Sign in to manage masters</p>
 
         <div className="form-group">
