@@ -12,7 +12,7 @@ export function Sidebar({ user, onLogout }) {
       <div className="sidebar-top">
         {!collapsed && (
           <div className="sidebar-brand">
-            <h2>EndsolAdmin</h2>
+            <h2>Eeendsol Admin</h2>
             <span>{user?.phone_number}</span>
           </div>
         )}
